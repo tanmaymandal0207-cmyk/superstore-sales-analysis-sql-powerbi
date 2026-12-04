@@ -1,5 +1,7 @@
 # Data
 
+[← Back to README](../README.md)
+
 The data is **not stored in this repository** (`*.csv` is in `.gitignore`). The project uses three CSV extracts split from the public **Superstore** sample dataset, which remains the property of its original publisher.
 
 ## Expected files
